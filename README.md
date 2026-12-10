@@ -154,6 +154,7 @@ A curated list of reinforcement learning (RL) for agents.
 - **VAGEN**: Training VLM Agents with Multi-Turn Reinforcement Learning [[Code]](https://github.com/RAGEN-AI/vagen)
 - **OpenManus-RL** [[Code]](https://github.com/OpenManus/OpenManus-RL) & **OpenManus** [[Code]](https://github.com/mannaandpoem/OpenManus)
 - **RAGEN**: Training Agents by Reinforcing Reasoning [[Code]](https://github.com/ZihanWang314/ragen)
+- **MotorAssistEnv**: Biophysically Calibrated Closed-Loop Deep Brain Stimulation RL Environment for LLM & Policy Agents (OpenEnv + Gymnasium + GRPO) [[Docs]](https://virushacks.github.io/parkinson-disease/) [[Code]](https://github.com/VirusHacks/parkinson-disease)
 
 ### RL-based LLM tuning
 - **Open-Reasoner-Zero**: An Open Source Approach to Scaling Up Reinforcement Learning on the Base Model [[Preprint'25]](https://arxiv.org/abs/2503.24290) [[Code]](https://github.com/Open-Reasoner-Zero/Open-Reasoner-Zero)
