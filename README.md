@@ -24,6 +24,7 @@ A curated list of reinforcement learning (RL) for agents.
 - **Deep Research Agents**: A Systematic Examination And Roadmap [[Preprint'25]](https://arxiv.org/abs/2506.18096) [[AwesomeList]](https://github.com/ai-agents-2030/awesome-deep-research-agent)
 
 ### RL for Computer-using Agents
+- **A³**: Learning CLI Agents with Structured Action Credit under Selective Observation [[NeurIPS'26]](https://arxiv.org/abs/2605.08013) [[Code]](https://github.com/Hoyant-Su/Agentic-RL-A3) [[Model]](https://huggingface.co/Hoyant-Su/A3-Qwen3-14B)
 - **TMax**: A Simple Recipe for Terminal Agents [[Preprint'26]](https://arxiv.org/abs/2606.23321) [[Code]](https://github.com/hamishivi/tmax) [[Blog]](https://wai-org.com/blog/tmax/#training-tmax-with-rl)
 - **UI-TARS-2 Technical Report**: Advancing GUI Agent with Multi-Turn Reinforcement Learning [[Preprint'25]](https://arxiv.org/abs/2509.02544) [[Code]](https://github.com/bytedance/UI-TARS)
 - **OPENCUA**: OpenFoundations for Computer-Use Agents [[Preprint'25]](https://arxiv.org/abs/2508.09123) [[Code]](https://github.com/xlang-ai/OpenCUA)
@@ -116,6 +117,7 @@ A curated list of reinforcement learning (RL) for agents.
 
 ## 🕹 Benchmarks
 ### CLI
+- **ShellOps**: A Verifiable CLI Benchmark Suite for Repository-Scale Filesystem Tasks [[NeurIPS'26]](https://arxiv.org/abs/2605.08013) [[Dataset]](https://huggingface.co/datasets/Hoyant-Su/ShellOps) [[Code]](https://github.com/Hoyant-Su/Agentic-RL-A3)
 - **Science's Last Exam** [[Website]](https://sciences-last-exam.org/) [[Code]](https://github.com/Gen-Verse/Science-Last-Exam)
 - **Terminal-Bench-Science**: Evaluating AI agents on research workflows across scientific domains [[Website]](https://www.terminal-bench-science.ai/) [[Code]](https://github.com/harbor-framework/terminal-bench-science)
 - **Terminal-Bench**: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces [[Preprint'26]](https://arxiv.org/abs/2601.11868) [[Website]](https://www.tbench.ai/) [[Code]](https://github.com/harbor-framework/terminal-bench)
