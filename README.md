@@ -38,6 +38,7 @@ A curated list of reinforcement learning (RL) for agents.
 ### RL for Research Agents
 - **Feynman-0 Flash**: First Steps Toward Scalable RL on Science Tasks [[Preprint'26]](https://arxiv.org/abs/2612.07814) [[Model]](https://huggingface.co/benchflow/Feynman-0-Flash)
 - **MultiAgent-OPD**: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation [[Preprint'26]](https://arxiv.org/abs/2610.23234)
+- **SPADER**: Step-wise Peer Advantage with Diversity-Aware Exploration Rewards for Multi-Answer Question Answering [[EMNLP'26]](https://aclanthology.org/2026.emnlp-main.894/) [[Code]](https://github.com/KhanCold/spader)
 - **REDSearcher**: A Scalable and Cost-Efficient Framework for Long-Horizon Search Agents [[Preprint'26]](https://arxiv.org/abs/2602.14234) [[Code]](https://github.com/RedSearchAgent/REDSearcher)
 - **ArenaRL**: Scaling RL for Open-Ended Agents via Tournament-based Relative Ranking [[Preprint'26]](https://arxiv.org/abs/2601.06487)
 - **IterResearch**: Rethinking Long-Horizon Agents via Markovian State Reconstruction [[Preprint'25]](https://arxiv.org/abs/2511.07327)
